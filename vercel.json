@@ -1,0 +1,9 @@
+{
+  "builds": [{ "src": "next.config.js", "use": "@vercel/next" }],
+  "routes": [{ "src": "/(.*)", "dest": "/" }],
+  "functions": {
+    "app/api/**/*.ts": {
+      "runtime": "nodejs18.x"
+    }
+  }
+}
